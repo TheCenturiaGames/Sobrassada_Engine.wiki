@@ -9,7 +9,34 @@ It’s common to include the GVD, to give the reader a basic overview of the ga
 
 ## 3Cs
 ### Camera 
-How the camera behaves (e.g., third-person, first-person, isometric) and movement style (e.g., smooth tracking, fixed). Details on camera controls, zoom, dynamic adjustments (e.g., repositioning during combat), etc... 
+#### Characteristics
+
+The game features a third-person, top down camera with an orthographic projection. 
+To give the artists more options in their design by showing tiles from two sides, a panning angle of 45 degrees is used.
+The tilting angle is set to be 45° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
+The tilting angle is subject to change and might be refined after playtesting. Everything is developed in a way to support future changes of this angle.
+The projection width is 20 meters.
+For in game cutscenes and depending on different parts of the level, the projection width can change dynamically.
+
+Characteristics overview: 
+- Third person
+- Top down
+- Parallel projection
+- Panning angle: 45°
+- Tilting angle: 45°
+- Projection width: 20 meters
+
+#### Movement style
+By default the camera follows player by showing him in the middle of the screen. 
+To enhance how the game feels the following adjustments to this behaviour are made during play: 
+- If the player moves in a certain direction, the camera moves ahead of the player by a certain amount to show more of the path ahead
+- If the player moves to a confined space the projection width decreases to show more detail, in the same the projection width increases in large open spaces and during boss battles
+- When the player solves puzzles, the camera is fixed to the puzzle space and does not move with the player. This effect ends either when the puzzle is solved or the player goes to the 
+edge of the screen. Then the camera pans back to focus the player. 
+- All adjustments are applied with smoothing to avoid instant changes in camera movement. 
+
+#### Additional effects
+When certain attacks hit the ground the camera vibrates. <span style="color:red">**(TODO Specify which attacks can cause that)**</span>.
 
 ### Controls 
 List of controls
