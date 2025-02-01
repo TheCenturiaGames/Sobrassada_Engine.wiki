@@ -21,32 +21,167 @@ List of controls
 |…				
 
 ### Player Character 
-A brief description/introduction of the player character(s): how the character should feel to the player while moving (e.g., grounded like Joel, heavy like Kratos, lightweight like Spider-Man). It also includes the expected player experience based on the movement and attack mechanics.
+**CÚ CHULAINN**
+
+**Introduction:** Cú Chulainn defies expectations. He’s not the hulking, brutish warrior many might picture but instead a wiry, youthful figure brimming with energy and sharp confidence. His lean frame masks a strength born of relentless training and an unshakable will. His design draws inspiration from traditional Celtic attire, infused with vibrant colors and modern stylization.
+While his appearance might be unassuming, Cú is every inch the warrior destined for greatness. His fighting style is a testament to his skill. Flair—fluid, audacious, and imbued with a cocky charm, this fighting style reveals his self-assuredness. And yet, beneath the swagger lies a man of unyielding principles. Cú fights following his profound loyalty and unwavering sense of honor. His every action is driven by a fierce determination to uphold the ideals he believes in, even when the cost is high.
+**How the character movement should feel:** when playing, Cú Chulainn should feel confident, powerful and agile, showcasing his demigod status, a mythical warrior with supernatural abilities.
+**Movement experience:** lightning-fast reflexes and superhuman agility.
+**Attack experience:** fluid, intense and immersive, balancing raw power with strategy.
+
 
 #### Playable characters
-List of skins or other playable characters focusing on the following:
-- **Introduction** Explain 
-	- Brief introduction and how they fit into the game's narrative.
-	- When is the character 1st introduced in the game (eg. specific levels, story moments…)
-- **Character role** (What is their purpose or unique abilities within the game mechanics?)
+**CÚ CHULAINN**
+- **Introduction**  
+	- Cú Chulainn is the main character, a hero demigod on a quest for honor stained with tragedy. 
+	- As the main character, he is the first character introduced in-game, at the beginning of the tutorial.
+- **Character role**
+	- His objective is to retrieve the mystical brown bull that has been stolen. To achieve this he'll face both mythical and human enemies that get in his way. 
+	- His abilities center around his mastery of the Gáe Bolg spear and his Ríastrad mode, a berserk state that enhances his raw power.
 
-#### Player actions == abilities
-List and describe all of the mechanic featured in the game, including camera (only if necessary), scoring, goals, win / loss conditions etc.
-- Walk, Run
-- Behaviour
-- List of Animations
-- Sound
-- Particles
-- Jump
-- Slide
-- Collect
-- Talk
-- Crouch?
-- Shoot
-- Death
-- …
+
+#### Player actions
+
+**ANIMATION STATE FLOW**
+<figure><img src="https://cdn.discordapp.com/attachments/1318320185714937926/1334910492938080297/image.png?ex=679ee886&is=679d9706&hm=8753f356ef81636d237ef2e44e86aa5d01a0ef022458f8ff89e6bd4b3c39ecb6&"></figure>
+
+Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” condition cannot be met.
+
+**DEFAULT  MODE**
+
+**Movement**
+- **Idle**
+	- **_Behaviour:_** In Default Mode, Cú Chulainn stands tall with a relaxed but ready posture, his weight slightly shifted onto one leg. His breathing is steady, showcasing his battle-readiness even in stillness.
+	- **_List of Animations:_** Idle, animation of the character unmoving in a fixed pose, showing up only his breathing.
+	Sound: Minimal and subtle, slight breathing or the slight sound of his feet stirring the ground.
+	- **_Particles:_** Very subtle dust-like particles near his feet that occasionally stir with his breathing.
+
+- **Walk, Run**
+	- **_Behaviour:_** In Default Mode, his walk is measured and assured, exuding confidence with each step. When running, his agility shines—his movements are swift, efficient, and balanced, as if every motion is an extension of instinctual battle prowess.
+	- **_List of Animations:_** Walk, Run.
+	- **_Sound:_** Footsteps on different surfaces, the slight rustle of his clothes, and a slight huff while running.
+	- **_Particles:_** Small dust clouds that kick from the ground as he moves, particularly on rough or loose terrain like dirt.
+
+- **Dash**
+	- **_Behaviour:_** Invulnerable dash with cooldown. While dashing, the character cannot take any damage from enemy sources. [Example](https://media.discordapp.net/attachments/1318320185714937926/1334229250999451749/dash.gif?ex=679f1112&is=679dbf92&hm=defa7ab38fc5420744ba2fdfd837179e63c82c638ac90b8473ea8eeb5229cf9e&=&width=467&height=310).
+	- **_List of Animations:_** Dash.
+	- **_Sound:_** A sharp “woosh” of cutting air, plus a brief skidding sound upon landing.
+	- **_Particles:_** A faint after-image of Cú that showcases his path, plus dust particles depending on the terrain.
+
+**Attack**
+- **Basic**
+	- **_Behaviour:_** Releases a normal thrusting attack that can easily reach enemies. Consecutively, the character forms a stance and performs a 360 horizontal slash around itself. 
+	- **_List of Animations:_** Basic Attack.
+	- **_Sound:_** A sharp thrusting sound. If the attack connects, an impact sound occurs.
+	- **_Particles:_** A faint white trail follows the path of the spear during the attack, dissipating as the strike finishes.
+
+- **Ranged**
+	- **_Behaviour:_** Upon executing the attack, the spear is thrown towards the enemy. On impact, the spear damages the enemy. The spear then returns to the hand instantly.
+	- **_List of Animations:_** Spear throwing.
+	- **_Sound:_** A sharp “woosh” of cutting air as the spear is thrown. On impact, a thundering impact sound is played. On the return of the spear, another woosh sound is played, but with the attack of the sound first played in reverse to add a supernatural feel.
+	- **_Particles:_** A white trail following the spear both on the launch and the return.
+
+- **Ultimate**
+	- **_Behaviour:_** When activated, the spear is nailed to the ground, releasing a wave of emerging barbs, sweeping nearby enemies with a torrent of spectral magic dealing damage with knockback effect. The direction of the ability would be 360 degrees from the player. 
+	- **_List of Animations:_** Ultimate, emerging barbs.
+	- **_Sound:_** Sounds of crashing waves after the attack hits enemies (like how waves crash violently against rocks) and the sound of a raging tsunami after being summoned. Alternatively, a volcano eruption can work. For every barb that emerges, a ground crash sound effect.
+	- **_Particles:_** Light ripple particles.
+
+**Other**
+- **Receive damage**
+	- **_Behaviour:_** When Cú Chulainn receives damage, he loses his stance for X seconds. After that time has passed, he recovers his stance.
+	- **_List of Animations:_** Damage.
+	- **_Sound:_** Cú Chulainn grunts from the pain.
+	- **_Particles:_** Impact frame.
+
+- **Fall**
+	- **_Behaviour:_** When Cú Chulainn falls off the level, he maintains equilibrium and prepares for landing. Upon landing back onto the level, Cú Chulainn slightly crouches and immediately returns to his usual stance.
+	- **_List of Animations:_** Fall, Land.
+	- **_Sound:_** Wind sound effect for falling and a loud stomp upon landing.
+	- **_Particles:_** Wind effect for falling. A circle-shaped wave of dust particles and purple magic particles on the landing spot.
+
+- **Death**
+	- **_Behaviour:_** When Cú Chulainn loses all his health points, he loses the game and dies.
+	- **_List of Animations:_** Death, The Morrigan’s game over woosh.
+	- **_Sound:_** A grunt as he falls to the ground, followed by a heavy thud as he hits the ground. The Morrígan’s game over woosh is a crow’s “caw” plus a sharp air-cutting “woosh”.
+	- **_Particles:_** Dust particles as he hits the ground.
+
+- **Respawn**
+	- **_Behaviour:_** When Cú Chulainn dies, he reappears at the last savepoint with a fade in/fade out effect.
+	- **_List of Animations:_** Respawn.
+	- **_Sound:_** A crow’s “caw”.
+	- **_Particles:_** Purple magic particles emerging from the ground up to his body.
+
+
+**RÍASTRAD MODE**
+
+- **General**
+	- **_Behaviour:_** Temporary berserk state that grants the character greater strength and invulnerability. Cú Chulainn regenerates all his HP and cannot take damage and cannot die. When entering this mode, the character’s texture changes to a dark shadowy variation of his original colors. 
+	- **_List of Animations:_** applied to all animations in this mode.
+	- **_Sound:_** The player can hear fire ember sounds.
+	- **_Particles:_** His body emits a fiery aura with golden orange embers and his eyes generate a trail when moving. 
+
+**Movement**
+- **Idle**
+	- **_Behaviour:_** When on Ríastrad mode, the idle resembles more like a beast than a human; the breathing is ragged and frenetic, all body tense and ready to attack, a combat pose as a default pose to strike the enemies swiftly and quickly, his back is slightly curved, and his teeth are showing in a permanent snarl. Both legs are spread, his right leg a little flexed. [Example](https://mx.pinterest.com/pin/5066618329794106/).
+	- **_List of Animations:_** Idle, animation of the character unmoving in a fixed pose, showing up only his breathing. 
+	- **_Sound:_** The sounds Cú emits in this mode are the sounds akin to a wild beast. Growls, snarls, and huffs resembling those of a wolf. 
+	- **_Particles:_** Beneath him appears an impact spinning circle with the same color as the embers.
+
+- **Walk, Run**
+	- **_Behaviour:_** When on Ríastrad mode, the walk and run circles are still two legged, but with his back curved slightly, he walks aggressively like a caveman (center of gravity a little lower ) and with quick steps. When he is running, his center of gravity gets a little lower and his steps get a wider arch after each one, shortening distances and making him quicker. [Example 1](https://www.youtube.com/watch?v=mP93YcbQfeg) and [Example 2](https://i.pinimg.com/736x/e8/93/45/e893454d013af020b0c79f5b66104b7e.jpg). 
+	- **_List of Animations:_** Walk, Run. 
+	- **_Sound:_** He just huffs in this state, breathing heavily. 
+	- **_Particles:_** Small golden orange "ashes" or dots that generate with each step and then disappear.
+
+- **Dash**
+	- **_Behaviour:_** In this mode, Cú uses his legs and arms like a four legged beast to propel himself forward, this movement is snappy and instantaneous. [Example](https://ibb.co/H4B4rqm). Alternatively, he moves in a fast straight line, with the attack stance ready and direct for the kill. 
+	- **_List of Animations:_** Dash.
+	- **_Sound:_** During the dash, a flamethrower-like effect. After the dash, it plays the sound of a violent stomping on the floor.
+	- **_Particles:_** The trail behind that the dash leaves behind to give the illusion of rapid movement. 
+
+
+**Attack**
+- **Basic**
+	- **_Behaviour:_** Releases a thrusting attack with more force than in his normal mode, using his two hands to make the strike more powerful that reaches enemies. Consequently, the character forms a stance  with his legs spread wide and performs a 360 horizontal slash around itself using only his two hands on the weapon to put more strength into it.  
+	- **_List of Animations:_** Basic Attack.
+	- **_Sound:_** Spear thrust and slash sound with breaking bones sound.
+	- **_Particles:_** The spear has a golden orange trail around it when it performs the attack and when it finishes it, the trail breaks in various shards around the enemies (like a shattering effect) (the shards are merely visuals, not adding more damage to the attack).
+
+- **Ranged**
+	- **_Behaviour:_** Imprints more force into the throwing spear. The spear is replaced with a  solid trail of color to hit the enemy. Since he imprints so much strength he gets a little crouched forward before getting back to his idle pose. 
+	- **_List of Animations:_** Ranged Attack.
+	- **_Sound:_** A swoosh sound after the spear has been thrown. On impact, a breaking bones sound.
+	- **_Particles:_** A golden orange trail that follows the solid trail of color.
+  
+- **Ultimate**
+	- **_Behaviour:_** In this mode, he spins the spear once and drives the weapon on the floor, making it tremble slightly. Afterward, a tidal wave, made of emerging golden-orange light imbued with barbs, forms and progressively grows larger as it moves away from the character.
+	- **_List of Animations:_** Ultimate, Emerging barbs.
+	- **_Sound:_** When the spear impacts the ground, a breaking bones effect is played.
+	Sounds of crashing waves after the attack hits enemies (like how waves crash violently against rocks) and the sound of a raging tsunami after being summoned. Alternatively, a volcano eruption can work. For every barb that emerges, a ground crash sound effect.
+	- **_Particles:_** Light ripple particles with a fiery aura.
+
+
+**Other**
+- **Transformation**
+	- **_Behaviour:_** A golden orange semi hemisphere surrounds him with some particles, as he begins his Ríastrad idle stance to transform.  The hemisphere then breaks causing an expansive wave that travels til the end of the screen and breaks. When the Ríastrad ends, Cú Chulainn calms down to his usual idle animation and his texture returns back to normal as the particles fade out.
+	- **_List of Animations:_** Transform, Transform back.
+	- **_Sound:_** A sound of tearing flesh for the transformation. Sound of extinguishing fire for going to default mode. 
+	- **_Particles:_** Some golden orange particles around the hemisphere.  
+
+- **Fall**
+	- **_Behaviour:_** When Cú Chulainn falls off the level, he maintains equilibrium with a wider more animalistic pose and prepares for landing. Upon landing back onto the level, Cú Chulainn crouches and immediately returns to his Ríastrad stance.
+	- **_List of Animations:_** Fall, Land.
+	- **_Sound:_** Wind sound effect for falling, a loud stomp upon landing and the sound of the ground cracking.
+	- **_Particles:_** Wind effect for falling and a circle-shaped crack on the landing spot with some dust particles.
+
 #### Player stats
-List and describe all of the player related stats e.g. health, ammunition, lives etc. How do these stats function in the game?
+**CÚ CHULAINN**
+- **Lives:** In each level there are savepoints after every fight and change of locations. If the player character loses all his health, he dies and is respawned in the last savepoint.
+- **Health bar:** Cú Chulainn has a health bar that indicates the amount of HP he has left before dying. That bar is full at X HP. The player can partially (X integer) refill this health bar with the mushroom pickup or completely refill it when entering Ríastrad mode. The bar loses HP (X integer), when receiving damage from an enemy, trap or if the character falls off the level.
+- **Mana bar:** The bar is divided in X sections and it partially (X integer) fills for every X pickup found. For each full section, the player is able to execute the combo finisher or ultimate attack in battle. After executing one of those attacks the last filled section of the bar is emptied.
+- **Fury Bar:** It fills during combat for each successful hit (one hit = X % refill). Once the bar is full, player will be able to trigger Ríastrad for enhanced combat by pressing X. This state lasts X seconds. When finished, the bar is fully emptied.
+
 
 
 ## Gameplay 
