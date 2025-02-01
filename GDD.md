@@ -39,13 +39,18 @@ edge of the screen. Then the camera pans back to focus the player.
 When certain attacks hit the ground the camera vibrates. <span style="color:red">**(TODO Specify which attacks can cause that)**</span>.
 
 ### Controls 
-List of controls
-|Action	| XBOX |	PS	| PC | 	…
-| --- |
-|Attack	| X	Square	Mouse Left	…
-|Jump	| A	X	Space	
-|Movement | 	Left Stick	Left Stick	WASD	
-|…				
+List of controls for the main character.
+
+|                                       | PC                                                                       | Controller (PS5)                                                | Controller (Xbox)                                               |
+| ------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- | --------------------------------------------------------------- |
+| Player movement                       | W (up)<br>A  (left)<br>S   (down)<br>D  (right)                          | Right stick                                                     | Right stick                                                     |
+| Melee attack (** Gáe Bolg - Basic**)  | Left mouse click                                                         | Square button                                                   | Cross button                                                    |
+| Range Attack (** Gáe Bolg - Ranged**) | Hold left mouse click + Choose direction with mouse + Release left click | Hold square + Choose direction with left stick + Release square | Hold cross  + Choose direction with right stick + Release cross |
+| Finisher (**Gáe Bolg - Ultimate** )   | F key                                                                    | R2 trigger                                                      | RT trigger                                                      |
+| Dash                                  | Space key                                                                | Cross button                                                    | A button                                                        |
+| Pickup items / Puzzle                 | E key                                                                    | Circle button                                                   | B button                                                        |
+| Rage (Ríastrad transformation)        | Q key                                                                    | Triangle button                                                 | Y button                                                        |
+			
 
 ### Player Character 
 A brief description/introduction of the player character(s): how the character should feel to the player while moving (e.g., grounded like Joel, heavy like Kratos, lightweight like Spider-Man). It also includes the expected player experience based on the movement and attack mechanics.
