@@ -143,7 +143,28 @@ Breakdown description of each level, including what enemies, pickups, and other 
 
 
 ## Economy and Loot
-Describe all of the entities the player can interact with, such as powerups, weapons, collectibles... Also detail everything about each entity including its rules, behaviors and stats.
+There are 3 main systems in this game that use different types of economy:
+
+### Health 
+**Description:** Health is represented in integers. Maximum health is 5. Receiving damage from any source results in -1 health, and after being hit the player has 1 second of invulnerability.
+Eating a mushroom restores 1 health. Using the Riastrad transformation completely heals up. The miniboss drops one heart, which doubles player's max health on pickup.
+
+**Representation:** Stylized pips surround the riastrad meter. Getting hit drops one pip, healing up restores one pip. There are 5 pips above the meter. When picking up the miniboss' heart, 5 additional pips appear below the meter.
+
+### Riastrad Charge 
+**Description:** Riastrad ranges from 0 to 100, 0 being empty and 100 full charge. Any **basic attack** that connects will charge the riastrad meter by 5 (with enemies, destructible props, etc.).
+Receiving damage from **enemies** will charge Riastrad by 10. 
+
+**Representation:** A stylized gauge progressively fills with liquid whn gaining gauge. At full charge an angry face appears.
+When triggering the transformation, a Black aura surrouds the meter. Then the liquid starts lowering during 5 seconds ultil it empties out and the transformation ends.
+
+### Ultimate attack
+**Description:** The ultimate attack meter ranges from 0 to 5, 0 being empty and 5 full charge. Killing enemies and destroying objects will give 1 charge of the attack.
+When triggering the ultimate attack, the player will deal damage in a big AOE (area of effect) and the charge will deplete.
+
+**Representation:** When killing enemies and destroying objects wisp particles will flow towards the weapon. When fully charged the weapon will glow, and leave a trail behind when the player moves around.
+
+
 ### Items
 - Customizable (cosmetic)
 - Equippable (non-cosmetic): weaponry
