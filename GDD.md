@@ -347,7 +347,7 @@ Appearance:
 			  
 	  
 				  
-				**—  Human Enemies   —**
+**—  Human Enemies   —**
 
 **Enemy Type 1: Human Soldier**
 
