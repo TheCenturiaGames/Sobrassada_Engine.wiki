@@ -234,31 +234,151 @@ Describe how the player progresses through the game and what the requirements ar
 E.g. Progressing is structured in a linear fashion. Each level can award a maximum of 3 stars. The player achieves a star by collecting it in the level. To unlock the next level, the player needs to collect at least 1 out of a possible 3 stars.
 
 
-## AI or Non-Player Characters (NPCs)
+## **AI or Non-Player Characters (NPCs)**
+
 Describe all of the non-player characters in the game, including their appearances, their purpose in the game etc. For each group, define how they interact with the player and world (different states they can enter: wander, follow, patrol, etc…).
-### General
-AI states that can be perform by any NPC
-- Stance
-	- Behaviour
-	- Animations
-	- Sound
-	- Particles
-- Wander
-### Crew 
-Neutral towards the player.
-- Flee
-### Allies 
-Follow or help the player in some way. 
-- Follow 
-- Range
-### Enemies 
-Regular enemies: list of enemies and their behave description
-- Attack the player on sight.
-- Patrol
-- Melee 
-- Range
-### Bosses
-- List of Bosses – perform specific behavior or movement  
+
+### **General**
+
+### **Crew**
+
+Appearance: 
+
+* Men, Adult, Civilian, Cultural clothes of the city  
+  * **Behavior:**   
+    * **Wounded:** NPC is in pain on the floor.  
+        
+* Women, Adult, Civilian, Cultural clothes of the city  
+  * **Behavior:**   
+    * **Death:**  NPC is dead on the floor.  
+* Baby, Civilian, with blankets in a basket  
+  * **Behavior:**   
+    * **Crying:** NPC is crying on the floor.
+
+* Man, Soldier, Medieval Armor  
+  * **Behavior:**   
+    *  **Death:**  NPC is dead on the floor.  
+* Women, Archer, Medieval Armor  
+  * **Behavior:**   
+    * **Range:**  NPC is shooting enemies. 
+
+### **Allies** 
+
+### **Raven**
+
+Appearance:
+
+* Stylized Average-size raven  
+  * **Behavior:**   
+    * **Follow:** Follow the player in the game.  
+    * **Fate weaving:** As the goddess of prophecy, she can manipulate fate itself allowing her, among many things, to create the paths Cú Chulainn follows in the game. **The challenge** exists as a sub product of this ability: when bored, The Morrígan interferes in the level difficulty. See Morrígan enchant and endless spawning in [traps and puzzles](https://docs.google.com/document/d/139fEOaKzEwZD5YNJqWc29pzse8zFJ5tgclGOpo0-XdI/edit?tab=t.0).  
+      
+
+   
+Follow or help the player in the game. 
+
+* Follow  
+* Range
+
+### **Enemies**
+
+#### **Regular Enemies**
+
+Appearance:
+
+* **Enemy Type 1: Pooka (Changelings)**  
+  * **Appearance**: Small, humanoid creature with green skin.  
+  * **Behavior:**   
+    * **Aggressive**: Attacks the player on sight.  
+    * **Attack Type**: Ranged, shots themselves to the player.  
+    * **Roam**: Moves along a fixed area, looking for intruders.  
+    * **Altered State**: Once alerted by player presence, pursues the player until the threat is neutralized.
+
+* **Enemy Type 2: Banshee**  
+  * **Appearance**: Ghost screaming lady.  
+  * **Behavior:**   
+    * **Aggressive**: Attacks the player from range, screaming upon sight.  
+    * **Ranged Attacks**: Screaming causes harm to the player  
+    * **Altered State**: Once the player is in line of sight, begins attacking from a distance.  
+    * **Retreat**: If the player gets too close, the banshee retreats to a safer distance to continue attacking.  
+  * **Environment Behavior:** 
+
+* **Enemy Type 3: Kelpie**  
+  * **Appearance**: A horse-like mist creature.  
+  * **Behavior**:  
+    * **Aggressive**: Approaches the player and attempts to deal damage with water melee attacks.  
+    * **Fireball Attack**: Periodically throws water balls that track the player's movements.  
+    * **Roam**: Roams in erratic patterns, occasionally pausing to regenerate its energy (periodic periods of inactivity).  
+    * **Altered State**: Increases the frequency of water balls attacks when the player is within a certain range.  
+  * **Environment Behavior:**  
+    * **Environmental Interaction**: Can interact with environmental objects (e.g., healing near bodies of water)
+
+**Special Enemies**
+
+1. **Elite Enemy: Dullahan**  
+   * **Appearance**: A towering headless rider, wielding a massive sword,the mount being an amorphous form.  
+   * **Behavior**:  
+     * **Aggressive**: Will pursue the player and engage in powerful melee attacks.  
+     * **Attack Type**: A mix of fast slashes and slow but high-damage overhead attacks.  
+     * **Patrol**: Roams larger areas, occasionally stopping to scan the environment for threats.  
+     * **Altered State**: Increases aggression when the player enters close range.  
+     * **Special Move**: Uses a ground slam attack when the player is too far away, creating shockwaves that deal damage in a wide radius.  
+       
+
+   **2\. 	Mini-Boss: Ellen Trechend**  
+   * **Appearance**: A multi-headed bird, each head having its own personality and attack style.  
+   * **Behavior**:  
+     * **Aggressive**: Attacks the player on sight using multiple heads to strike at different angles.  
+     * **Attack Type**: Multi-headed bite and poisonous spit.  
+     * **Idle**: Does not patrol, but rather waits for the player to enter its lair.  
+     * **Altered State**: If  damaged or the player gets too close, all heads become enraged, increasing attack speed and damage.  
+     * **Special Move**: When one head is severed, it temporarily weakens the others.
+
+	
+
+			  
+			  
+	  
+				  
+				**—  Human Enemies   —**
+
+**Enemy Type 1: Human Soldier**
+
+* **Appearance: Soldier armed with a sword and shield.**  
+* **Behavior:**  
+  * **Aggressive:** Attacks the player on sight.  
+  * **Attack Type:** Melee slashes with sword**.** Might pause the attack to use the shield.  
+  * **Patrol:** Moves along a fixed path, looking for intruders.  
+  * **Altered State:** Once alerted by player presence, pursues the player until the threat is neutralized.
+
+**Enemy Type 2: Human Archer**
+
+* **Appearance: Soldier with a bow and quiver of arrows.**  
+* **Behavior:**  
+  * **Aggressive:** Attacks the player from range, shooting arrows upon sight.  
+  * Idle: Standing in high points if possible.  
+  * Ranged Attacks: Shoots arrows at the player. The range of the attack varies based on the environment (clear areas vs. obstructed ones).  
+  * **Altered State:** Once the player is in line of sight, begins shooting from a distance.
+
+**Enemy Type 3: Bandit**
+
+* **Appearance:** A lightly armored human carrying a dagger and a bow.  
+* **Behavior:**  
+  * **Aggressive:** Attacks from a distance by shooting arrows, closing in to engage in melee combat if the player gets too close.  
+  * Idle: Stands watch on high ground, searching for opportunities to strike.  
+  * **Hybrid Attacks:** Alternates between ranged and melee attacks, depending on the player's distance.  
+  * **Altered State:** Upon entering the player's line of sight, begins attacking aggressively.
+
+**Elite Enemy: Knight**
+
+* **Appearance**: A towering warrior, wielding a massive Hammer.  
+  * **Behavior**:  
+	* **Aggressive**: Will pursue the player and engage in powerful melee attacks.  
+    * **Attack Type**: A mix of fast slashes and slow but high-damage overhead attacks.  
+    * **Patrol**: Roams larger areas, occasionally stopping to scan the environment for threats.  
+    * **Altered State**: Increases aggression when the player enters close range.  
+    * **Special Move**: Uses a ground slam attack when the player is too far away, creating shockwaves that deal damage in a wide radius.
+
 
 
 ## Game Story
