@@ -240,7 +240,7 @@ The game follows a linear structure with interconnected areas. Each section incl
 
 Progression: Cú Chulainn unlocks new abilities as he progresses, while also encountering increasingly difficult challenges, such as complex puzzles, traps, and stronger enemies.
 
-Narrative: The story is guided by the Morrígan, who narrates key events throughout the journey. She offers insights, warnings, and commentary, shaping the player's experience of the world. Provides a constant presence as she follows Cú Chulainn in the form of a raven. The focus is on Cú Chulainn's predetermined fate as told by the Morrígan.
+Narrative: The story is guided by the Morrígan, who narrates key events throughout the journey. She offers insights, warnings, and commentary, shaping the player's experience of the world. Provides a constant presence as she follows Cú Chulainn in the form of a crow. The focus is on Cú Chulainn's predetermined fate as told by the Morrígan.
 
 
 ## **AI or Non-Player Characters (NPCs)**
