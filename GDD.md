@@ -44,8 +44,8 @@ List of controls for the main character.
 |                                       | PC                                                                       | Controller (PS5)                                                | Controller (Xbox)                                               |
 | ------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- | --------------------------------------------------------------- |
 | Player movement                       | W (up)<br>A  (left)<br>S   (down)<br>D  (right)                          | Right stick                                                     | Right stick                                                     |
-| Melee attack (** Gáe Bolg - Basic**)  | Left mouse click                                                         | Square button                                                   | Cross button                                                    |
-| Range Attack (** Gáe Bolg - Ranged**) | Hold left mouse click + Choose direction with mouse + Release left click | Hold square + Choose direction with left stick + Release square | Hold cross  + Choose direction with right stick + Release cross |
+| Melee attack (**Gáe Bolg - Basic**)  | Left mouse click                                                         | Square button                                                   | Cross button                                                    |
+| Range Attack (**Gáe Bolg - Ranged**) | Hold left mouse click + Choose direction with mouse + Release left click | Hold square + Choose direction with left stick + Release square | Hold cross  + Choose direction with right stick + Release cross |
 | Finisher (**Gáe Bolg - Ultimate** )   | F key                                                                    | R2 trigger                                                      | RT trigger                                                      |
 | Dash                                  | Space key                                                                | Cross button                                                    | A button                                                        |
 | Pickup items / Puzzle                 | E key                                                                    | Circle button                                                   | B button                                                        |
@@ -464,19 +464,36 @@ The story document button links to a document inside our repository which contai
 
 
 ### HUD (Head’s Up Display)
-What you see on the screen while playing
-- Player stats
-- Dynamic – enemy HP, damage…
-- Mini-Map
-- Mission indicators /notifications
-- …
-### UI for the Tutorial
-What you see on the screen while playing the tutorial
-- Pop-ups
-- Notifications 
-- Screens
-- Etc,
+The game's HUD is minimalistic and located in the bottom left corner of the screen. It includes three elements: the health bar, the rage meter, and the ultimate attack cooldown indicator.
+[Example 1](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615097554345&cot=14)
 
+The health bar is shown as a broken chain over a wooden background, consisting of 5 links. Each time you take damage, one link is removed. However, defeating the miniboss restores the chain by adding 5 links back, making it whole again.
+[Health Bar Example 1](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615097207027&cot=14), [Health bar Example 2](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615097952528&cot=14)
+
+The rage meter appears as a liquid gauge that slowly fills with each attack on an enemy or object. Once it is completely filled, the meter glows and burns, indicating that the rage ability is ready to use. After activating it, the meter resets to empty.
+
+The ultimate attack is indicated by a cooldown UI element. When enough time has passed, this element glows, signaling that the ultimate attack is ready to be used again.
+[Rage Meter Example](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615097554345&cot=14)
+
+The final boss features a two-stage health bar. Initially, the bar displays the boss's armor with a rock-like texture. Once the armor is completely depleted, the display immediately switches to show the boss's actual health. This bar is positioned at the top center of the screen.
+[Boss Health Bar Example](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615099077563&cot=14)
+
+### UI for the Tutorial
+The tutorial UI is currently in a state where the player receives information about the mechanics through notifications. These show brief messages related to the action that needs to be performed, along with the icon of the key to press. Also, at the beginning of the level, the title appears as if it were Dark Souls in the middle of the screen. The health bar is still in process, but there is already an idea that could be implemented.
+
+#### Design of the UI
+The UI design must be related to the game; therefore, we have chosen characteristic elements of the Celtic style, such as borders (Cenefas in spanish), symbols, runes, typography, and colors that correspond to the types of materials and things commonly used in that era, such as wood (brown), stone (grey), nature (green), etc.
+[Celtic Frameset Example 1](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615096938167&cot=14), [Celtic Frameset Example 2](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615096938561&cot=14)
+
+##### **Title level** 
+The design includes a large title for the level, followed by a design of Celtic runes and a related Celtic symbol underneath. In the tutorial level called “Lost Bull”, the setting is in mystical ruins where the nature’s bull was found. The chosen symbol is one associated with magic interconnected with eternity, the mystical and beyond. The typography should be Celtic too. The title appears in the middle of the screen and then disappears. The design is simple because so much detail is not needed to present the level. [Title Level Example](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615966203577&cot=14)
+
+##### **Notifications of the mechanics** 
+In the design of the mechanics notifications, they are presented on a diamond-shaped base, and in the top and bottom corners, we have added brown Celtic borders to represent wood. The background of the diamond is green because this color is widely used for decoration and also relates to nature. Inside the diamond, there is a message that displays the action the player needs to take, and below it, there is an icon representing the key that needs to be pressed
+Also, inside the diamond, there is the symbol representing the tutorial, which is the triskel, using brown tones to contrast with the green of the diamond.
+
+[Example Notifications 1](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615688088932&cot=14)
+	
 
 
 ## Sound
