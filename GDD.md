@@ -218,20 +218,27 @@ Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” co
 
 ## Gameplay 
 ### Game modes 
-Detail all of the different game modes, including its requirements. 
-- Combat
-	- Description – how works this game mode.
-	- Win/Fail condition.
-	- List required HUD elements 
-	- …
-- Drive
-- Exploration
-- Stealth
-- ….
+#### Combat
+A real-time combat system featuring melee and ranged attacks, special abilities, and a dash mechanic.
+
+Win/Fail Condition: The player wins by defeating all enemies in an encounter or completing specific objectives. Failure occurs if the player's health reaches zero.
+
+Required HUD Elements: Health system for Cú Chulainn, special ability indicator, transformation bar meter, and boss health bar.
+
+#### Exploration
+The player navigates environments inspired by Irish mythology, interacting with it, solving puzzles, and uncovering a story.
+
+Objectives: Find lore elements, solve puzzles, find mushrooms, destroyable objects and find the bull.
+
+Required HUD Elements: Minimal HUD, with possible markers for interactable objects or locations.
+
 
 ### Progression & flow 
-Describe how the player progresses through the game and what the requirements are.
-E.g. Progressing is structured in a linear fashion. Each level can award a maximum of 3 stars. The player achieves a star by collecting it in the level. To unlock the next level, the player needs to collect at least 1 out of a possible 3 stars.
+The game follows a linear structure with interconnected areas. Each section includes combat challenges, exploration, and narrative-driven events.
+
+Progression: Cú Chulainn unlocks new abilities as he progresses, while also encountering increasingly difficult challenges, such as complex puzzles, traps, and stronger enemies.
+
+Narrative: The story is guided by the Morrígan, who narrates key events throughout the journey. She offers insights, warnings, and commentary, shaping the player's experience of the world. Provides a constant presence as she follows Cú Chulainn in the form of a raven. The focus is on Cú Chulainn's predetermined fate as told by the Morrígan.
 
 
 ## **AI or Non-Player Characters (NPCs)**
