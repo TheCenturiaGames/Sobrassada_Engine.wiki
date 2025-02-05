@@ -15,7 +15,7 @@ The game features a third-person, top down camera with an orthographic projectio
 To give the artists more options in their design by showing tiles from two sides, a panning angle of 45 degrees is used.
 The tilting angle is set to be 45° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
 The tilting angle is subject to change and might be refined after playtesting. Everything is developed in a way to support future changes of this angle.
-The projection width is 16 meters.
+The projection width is 20 meters.
 For in game cutscenes and depending on different parts of the level, the projection width can change dynamically.
 
 Characteristics overview: 
@@ -24,7 +24,7 @@ Characteristics overview:
 - Parallel projection
 - Panning angle: 45°
 - Tilting angle: 30°
-- Projection width: 16 meters
+- Projection width: 20 meters
 
 #### Movement style
 By default the camera follows player by showing him in the middle of the screen. 
@@ -45,7 +45,7 @@ List of controls for the main character.
 | ------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- | --------------------------------------------------------------- |
 | Player movement                       | W (up)<br>A  (left)<br>S   (down)<br>D  (right)                          | Right stick                                                     | Right stick                                                     |
 | Melee attack (**Gáe Bolg - Basic**)  | Left mouse click                                                         | Square button                                                   | Cross button                                                    |
-| Range Attack (**Gáe Bolg - Ranged**) | Hold left mouse click + Choose direction with mouse + Release left click | Hold square + Choose direction with left stick + Release square | Hold cross  + Choose direction with right stick + Release cross |
+| Range Attack (**Gáe Bolg - Ranged**) | Hold right mouse click + Choose direction with mouse + Release left click | Hold square + Choose direction with left stick + Release square | Hold cross  + Choose direction with right stick + Release cross |
 | Finisher (**Gáe Bolg - Ultimate** )   | F key                                                                    | R2 trigger                                                      | RT trigger                                                      |
 | Dash                                  | Space key                                                                | Cross button                                                    | A button                                                        |
 | Pickup items / Puzzle                 | E key                                                                    | Circle button                                                   | B button                                                        |
