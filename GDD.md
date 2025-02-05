@@ -138,13 +138,15 @@ When triggering the ultimate attack, the player will deal damage in a big AOE (a
 **Representation:** When killing enemies and destroying objects wisp particles will flow towards the weapon. When fully charged the weapon will glow, and leave a trail behind when the player moves around.
 
 
-### Items
-- Customizable (cosmetic)
-- Equippable (non-cosmetic): weaponry
-- Consumables
-- …
-### Currency
-Describe what currency can collect the player in game and how can be spend.
+## Items
+
+###Equippable (non-cosmetic)
+**Main Weapon:** Found in the first level, the main weapon is automatically equiped on pick-up. It has the appearance of a lance made out of fish bones.
+
+###Consumables
+**Mushrooms:** Instantly heal the player character by 1 health when picked up. They glow.
+**Miniboss heart:** A heart dropped by the miniboss in level 2-1. Doubles player maximum health from 5 to 10 on pickup.
+
 
 
 ## UI
