@@ -25,8 +25,11 @@ List of controls
 
 **Introduction:** Cú Chulainn defies expectations. He’s not the hulking, brutish warrior many might picture but instead a wiry, youthful figure brimming with energy and sharp confidence. His lean frame masks a strength born of relentless training and an unshakable will. His design draws inspiration from traditional Celtic attire, infused with vibrant colors and modern stylization.
 While his appearance might be unassuming, Cú is every inch the warrior destined for greatness. His fighting style is a testament to his skill. Flair—fluid, audacious, and imbued with a cocky charm, this fighting style reveals his self-assuredness. And yet, beneath the swagger lies a man of unyielding principles. Cú fights following his profound loyalty and unwavering sense of honor. His every action is driven by a fierce determination to uphold the ideals he believes in, even when the cost is high.
+
 **How the character movement should feel:** when playing, Cú Chulainn should feel confident, powerful and agile, showcasing his demigod status, a mythical warrior with supernatural abilities.
+
 **Movement experience:** lightning-fast reflexes and superhuman agility.
+
 **Attack experience:** fluid, intense and immersive, balancing raw power with strategy.
 
 
@@ -42,8 +45,7 @@ While his appearance might be unassuming, Cú is every inch the warrior destined
 
 #### Player actions
 
-**ANIMATION STATE FLOW**
-<figure><img src="https://cdn.discordapp.com/attachments/1318320185714937926/1334910492938080297/image.png?ex=679ee886&is=679d9706&hm=8753f356ef81636d237ef2e44e86aa5d01a0ef022458f8ff89e6bd4b3c39ecb6&"></figure>
+[**ANIMATION STATE FLOW**](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615986927599&cot=14).
 
 Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” condition cannot be met.
 
@@ -53,7 +55,7 @@ Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” co
 - **Idle**
 	- **_Behaviour:_** In Default Mode, Cú Chulainn stands tall with a relaxed but ready posture, his weight slightly shifted onto one leg. His breathing is steady, showcasing his battle-readiness even in stillness.
 	- **_List of Animations:_** Idle, animation of the character unmoving in a fixed pose, showing up only his breathing.
-	Sound: Minimal and subtle, slight breathing or the slight sound of his feet stirring the ground.
+	- **_Sound:_** Minimal and subtle, slight breathing or the slight sound of his feet stirring the ground.
 	- **_Particles:_** Very subtle dust-like particles near his feet that occasionally stir with his breathing.
 
 - **Walk, Run**
@@ -116,7 +118,7 @@ Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” co
 **RÍASTRAD MODE**
 
 - **General**
-	- **_Behaviour:_** Temporary berserk state that grants the character greater strength and invulnerability. Cú Chulainn regenerates all his HP and cannot take damage and cannot die. When entering this mode, the character’s texture changes to a dark shadowy variation of his original colors. 
+	- **_Behaviour:_** Temporary berserk state that grants the character greater strength and invulnerability. Cú Chulainn regenerates all his HP and cannot take damage and cannot die. He also gains an area of attack that damages enemies on contact. When entering this mode, the character’s texture changes to a dark shadowy variation of his original colors. 
 	- **_List of Animations:_** applied to all animations in this mode.
 	- **_Sound:_** The player can hear fire ember sounds.
 	- **_Particles:_** His body emits a fiery aura with golden orange embers and his eyes generate a trail when moving. 
