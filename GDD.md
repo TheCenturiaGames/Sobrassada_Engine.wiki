@@ -436,10 +436,31 @@ Describe what currency can collect the player in game and how can be spend.
 
 ## UI
 ### Menu
-What you see on the screen while no-playing (pause, game over,…)
-- Screen Flow– a flow chart showing how the player flows through each screen, and how each screen is linked together.
-- Buttons – how they work and their different states.
-- Wireframes (main menu, game over, credits etc.).
+The menu will be made in a consistant style across all screens. 
+A final style is not yet decided, the style that is implemented can be found [here](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764614921103632&cot=14).
+The corners of every button is styled like described [here](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615099589015&cot=14) and [here](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615096938561&cot=14).
+#### Flow chart
+The flow chart describing all the connections between the different screen can be found [here](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615286229831&cot=14).
+#### Buttons
+All Buttons mentioned on the wireframes have the same implementation. A down and up graphic is required, the click is performed after the click is released from the button.
+#### Wireframes
+- [Main menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615934004937&cot=14)
+- [Save menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615935151098&cot=14)\
+The game saves section can be scrolled through. If an element is selected, the Load and Delete buttons are activated. If nothing is selected they are greyed out.
+- [Death menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615939530231&cot=14)
+- [Credits menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615936117873&cot=14)\
+The repository, licences and upc buttons are links to the following destinations:
+	- **Repository:** Link to our GitHub repository 
+	- **Licences:** Link to the licence folder inside our repository
+	- **UPC:** Link to our hosted website
+- [Help menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615937361801&cot=14)\
+The controls section can be scrolled through.\
+The story document button links to a document inside our repository which contains the whole story (Optional, may not be implemented)
+- [Victory menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615940769128&cot=14)
+- [Pause menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615936634226&cot=14)
+- [Loading menu](https://miro.com/app/board/uXjVLtXBxAo=/?moveToWidget=3458764615937759771&cot=14)
+
+
 ### HUD (Head’s Up Display)
 What you see on the screen while playing
 - Player stats
