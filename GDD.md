@@ -15,7 +15,7 @@ The game features a third-person, top down camera with an orthographic projectio
 To give the artists more options in their design by showing tiles from two sides, a panning angle of 45 degrees is used.
 The tilting angle is set to be 45° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
 The tilting angle is subject to change and might be refined after playtesting. Everything is developed in a way to support future changes of this angle.
-The projection width is 20 meters.
+The projection width is 16 meters.
 For in game cutscenes and depending on different parts of the level, the projection width can change dynamically.
 
 Characteristics overview: 
@@ -23,8 +23,8 @@ Characteristics overview:
 - Top down
 - Parallel projection
 - Panning angle: 45°
-- Tilting angle: 45°
-- Projection width: 20 meters
+- Tilting angle: 30°
+- Projection width: 16 meters
 
 #### Movement style
 By default the camera follows player by showing him in the middle of the screen. 
