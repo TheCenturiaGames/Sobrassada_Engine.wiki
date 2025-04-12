@@ -11,28 +11,27 @@ It’s common to include the GVD, to give the reader a basic overview of the ga
 ### Camera 
 #### Characteristics
 
-The game features a third-person, top down camera with an orthographic projection. 
-To give the artists more options in their design by showing tiles from two sides, a panning angle of 45 degrees is used.
-The tilting angle is set to be 45° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
+The game features a third-person, top-down perspective camera simulating an orthographic projection. 
+To give the artists more options in their design by showing tiles from two sides, a field of view of 35 degrees is used.
+The tilting angle is set to be 40° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
 The tilting angle is subject to change and might be refined after playtesting. Everything is developed in a way to support future changes of this angle.
 The projection width is 20 meters.
 For in game cutscenes and depending on different parts of the level, the projection width can change dynamically.
 
 Characteristics overview: 
 - Third person
-- Top down
-- Parallel projection
-- Panning angle: 45°
-- Tilting angle: 30°
+- Top-down
+- Perspective camera simulating an ortographic projection.
+- Field of View: 35°
+- Tilting angle: 40°
 - Projection width: 20 meters
 
 #### Movement style
 By default the camera follows player by showing him in the middle of the screen. 
-To enhance how the game feels the following adjustments to this behaviour are made during play: 
+To enhance how the game feels, the following adjustments to this behaviour are made during play: 
 - If the player moves in a certain direction, the camera moves ahead of the player by a certain amount to show more of the path ahead
 - If the player moves to a confined space the projection width decreases to show more detail, in the same the projection width increases in large open spaces and during boss battles
-- When the player solves puzzles, the camera is fixed to the puzzle space and does not move with the player. This effect ends either when the puzzle is solved or the player goes to the 
-edge of the screen. Then the camera pans back to focus the player. 
+- When the player solves puzzles, the camera is fixed to the puzzle space and does not move with the player. This effect ends either when the puzzle is solved or the player goes to the edge of the screen. Then the camera pans back to focus on the player. 
 - All adjustments are applied with smoothing to avoid instant changes in camera movement. 
 
 #### Additional effects
@@ -81,7 +80,7 @@ While his appearance might be unassuming, Cú is every inch the warrior destined
 
 Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” condition cannot be met.
 
-**DEFAULT  MODE**
+**DEFAULT MODE**
 
 **Movement**
 - **Idle**
@@ -95,12 +94,6 @@ Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” co
 	- **_List of Animations:_** Walk, Run.
 	- **_Sound:_** Footsteps on different surfaces, the slight rustle of his clothes, and a slight huff while running.
 	- **_Particles:_** Small dust clouds that kick from the ground as he moves, particularly on rough or loose terrain like dirt.
-
-- **Dash**
-	- **_Behaviour:_** Invulnerable dash with cooldown. While dashing, the character cannot take any damage from enemy sources. [Example](https://media.discordapp.net/attachments/1318320185714937926/1334229250999451749/dash.gif?ex=679f1112&is=679dbf92&hm=defa7ab38fc5420744ba2fdfd837179e63c82c638ac90b8473ea8eeb5229cf9e&=&width=467&height=310).
-	- **_List of Animations:_** Dash.
-	- **_Sound:_** A sharp “woosh” of cutting air, plus a brief skidding sound upon landing.
-	- **_Particles:_** A faint after-image of Cú that showcases his path, plus dust particles depending on the terrain.
 
 **Attack**
 - **Basic**
@@ -212,7 +205,7 @@ Note that in Ríastrad Mode your HP can’t decrease, and thus the “0 hp” co
 #### Player stats
 **CÚ CHULAINN**
 - **Lives:** In each level there are savepoints after every fight and change of locations. If the player character loses all his health, he dies and is respawned in the last savepoint.
-- **Health bar:** Cú Chulainn has a health bar that indicates the amount of HP he has left before dying. That bar is full at X HP. The player can partially (X integer) refill this health bar with the mushroom pickup or completely refill it when entering Ríastrad mode. The bar loses HP (X integer), when receiving damage from an enemy, trap or if the character falls off the level.
+- **Health bar:** Cú Chulainn has a health bar that indicates the amount of HP he has left before dying. That bar is full at X HP. The player can partially (X integer) refill this health bar with the mushroom pickup or completely refill it when entering Ríastrad mode. The bar loses HP (X integer), when receiving damage from an enemy, trap, or if the character falls off the level.
 - **Mana bar:** The bar is divided in X sections and it partially (X integer) fills for every X pickup found. For each full section, the player is able to execute the combo finisher or ultimate attack in battle. After executing one of those attacks the last filled section of the bar is emptied.
 - **Fury Bar:** It fills during combat for each successful hit (one hit = X % refill). Once the bar is full, player will be able to trigger Ríastrad for enhanced combat by pressing X. This state lasts X seconds. When finished, the bar is fully emptied.
 
