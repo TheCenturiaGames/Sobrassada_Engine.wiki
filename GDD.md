@@ -15,7 +15,6 @@ The game features a third-person, top-down perspective camera simulating an orth
 To give the artists more options in their design by showing tiles from two sides, a field of view of 35 degrees is used.
 The tilting angle is set to be 40° to ensure a good compromise between a good perception of the space around the player while not losing the top down characteristic.
 The tilting angle is subject to change and might be refined after playtesting. Everything is developed in a way to support future changes of this angle.
-The projection width is 20 meters.
 For in game cutscenes and depending on different parts of the level, the projection width can change dynamically.
 
 Characteristics overview: 
@@ -24,7 +23,6 @@ Characteristics overview:
 - Perspective camera simulating an ortographic projection.
 - Field of View: 35°
 - Tilting angle: 40°
-- Projection width: 20 meters
 
 #### Movement style
 By default the camera follows player by showing him in the middle of the screen. 
